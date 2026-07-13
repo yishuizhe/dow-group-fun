@@ -1,0 +1,7 @@
+{
+  "name": "GroupFun",
+  "version": "4.0.0",
+  "entry": "dream_plugin.py",
+  "framework": "Dream-Moments-Dify",
+  "description": "群聊水王排行、梗百科和成就系统"
+}

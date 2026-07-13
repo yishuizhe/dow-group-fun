@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Runtime/private data
+config.json
+data/
+fun_center.db
+fun_center.db-*
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/

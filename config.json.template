@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "database_path": "data/fun_center.db",
+  "max_record_days": 30,
+  "top_limit": 3,
+  "meme_min_users": 3,
+  "meme_max_length": 50,
+  "water_king_threshold": 50,
+  "night_owl_threshold": 3,
+  "early_bird_threshold": 3,
+  "command_prefix": ""
+}
