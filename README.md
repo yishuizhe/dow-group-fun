@@ -1,9 +1,12 @@
 # 微信群聊娱乐中心（GroupFun）
 
+[![CI](https://github.com/yishuizhe/dow-group-fun/actions/workflows/ci.yml/badge.svg)](https://github.com/yishuizhe/dow-group-fun/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/yishuizhe/dow-group-fun)](https://github.com/yishuizhe/dow-group-fun/releases/latest)
+
 面向 [Dream-Moments-Dify](https://github.com/yishuizhe/Dream-Moments-Dify) 的群聊娱乐插件，提供水王排行、梗百科和个人成就。插件仅使用 Python 标准库与 SQLite，不需要额外安装依赖。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Dream Plugin](https://img.shields.io/badge/Dream_Plugin-v4.0.0-8b5cf6.svg)](manifest.json)
 
 > `v4.0.0` 已从旧版机器人插件接口迁移到 Dream 的 `dream_plugin.py` 接口。旧版 `GroupFun.py` 源码仍保留用于项目沿革参考，但当前维护与测试目标是 Dream-Moments-Dify。
